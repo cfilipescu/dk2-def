@@ -1,0 +1,9 @@
+**/CM4/Debug
+**/CM4/Release/*
+**/CM4/Core/RemoteProc/
+*.dts.bak
+manifest.prop
+.settings
+.vscode/*
+mx.scratch
+.mxproject
